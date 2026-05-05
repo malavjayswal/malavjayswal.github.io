@@ -1,0 +1,153 @@
+---
+title: ""
+page-layout: full
+---
+
+```{=html}
+<section class="hero">
+  <div class="hero-content">
+    <img src="images/profile.jpg" alt="Malav Jayswal" class="profile-photo" />
+    <div class="hero-text">
+      <h1>Malav Jayswal</h1>
+      <p class="tagline">Game Developer &nbsp;·&nbsp; UI/UX Designer &nbsp;·&nbsp; Freelance Creative</p>
+      <p class="location">📍 Vadodara, India</p>
+      <div class="social-links">
+        <a href="mailto:malavjayswal273@gmail.com" class="social-btn">✉ Email</a>
+        <a href="https://github.com/malavjayswal" target="_blank" class="social-btn">⌥ GitHub</a>
+        <a href="https://linkedin.com/in/malav-jayswal" target="_blank" class="social-btn">in LinkedIn</a>
+        <a href="resume/Malav_Jayswal_Resume.pdf" target="_blank" class="social-btn resume-btn">↓ Resume</a>
+      </div>
+    </div>
+  </div>
+</section>
+```
+
+---
+
+## About Me
+
+Motivated Computer Science graduate with hands-on experience in game development and a strong foundation in web technologies. Skilled in building interactive applications, designing 3D assets, and collaborating in development teams. Passionate about bridging the gap between technical functionality and creative design.
+
+---
+
+## Work Experience
+
+```{=html}
+<div class="experience-grid">
+
+  <div class="exp-card">
+    <div class="exp-header">
+      <div>
+        <h3 class="exp-title">UI Designer, Video Editor &amp; Graphic Designer</h3>
+        <p class="exp-company">Freelance Creative Designer</p>
+      </div>
+      <span class="exp-date">Apr 2025 – Present</span>
+    </div>
+    <ul class="exp-bullets">
+      <li>Working with multiple clients across industries to deliver tailored UI/UX designs, improving user experience and visual appeal of web and mobile interfaces.</li>
+      <li>Producing professional video edits including promotional videos, reels, and brand content using industry-standard editing tools.</li>
+      <li>Creating custom graphic design assets such as logos, banners, social media creatives, and marketing collateral aligned with client brand identities.</li>
+      <li>Managing end-to-end client communication, requirement gathering, and delivery of creative projects within agreed timelines.</li>
+    </ul>
+  </div>
+
+  <div class="exp-card">
+    <div class="exp-header">
+      <div>
+        <h3 class="exp-title">Game Developer</h3>
+        <p class="exp-company">Akiyam Solutions Private Limited · Vadodara, India</p>
+      </div>
+      <span class="exp-date">Apr 2023 – Apr 2025</span>
+    </div>
+    <ul class="exp-bullets">
+      <li>Designed and developed complete game characters and 3D props from scratch using industry-standard tools, ensuring high visual fidelity and performance optimization.</li>
+      <li>Built and iterated on game levels end-to-end, including environment layout, lighting, collision mapping, and gameplay flow for multiple game titles.</li>
+      <li>Collaborated closely with the development team to integrate assets into the game engine, ensuring smooth performance across target platforms.</li>
+      <li>Contributed to game design discussions, providing creative input on mechanics, storytelling, and visual consistency across projects.</li>
+    </ul>
+  </div>
+
+  <div class="exp-card">
+    <div class="exp-header">
+      <div>
+        <h3 class="exp-title">Graphic Designer (Internship)</h3>
+        <p class="exp-company">Akiyam Solutions Private Limited · Vadodara, India</p>
+      </div>
+      <span class="exp-date">Apr 2023 – Sep 2023</span>
+    </div>
+    <ul class="exp-bullets">
+      <li>Designed visual assets including UI elements, promotional graphics, and in-game artwork to support ongoing game development projects.</li>
+      <li>Created concept art and character references used as blueprints for 3D modelling and animation pipelines.</li>
+      <li>Worked with the creative team to maintain consistent art direction and branding across all project deliverables.</li>
+    </ul>
+  </div>
+
+</div>
+```
+
+---
+
+## Technical Skills
+
+```{=html}
+<div class="skills-grid">
+  <div class="skill-category">
+    <h4>Programming</h4>
+    <div class="skill-tags">
+      <span class="tag">Python</span>
+    </div>
+  </div>
+  <div class="skill-category">
+    <h4>Python Libraries</h4>
+    <div class="skill-tags">
+      <span class="tag">TensorFlow</span>
+      <span class="tag">Keras</span>
+      <span class="tag">OpenCV</span>
+      <span class="tag">NumPy</span>
+      <span class="tag">Pandas</span>
+      <span class="tag">Scikit-learn</span>
+    </div>
+  </div>
+  <div class="skill-category">
+    <h4>Web Technologies</h4>
+    <div class="skill-tags">
+      <span class="tag">HTML</span>
+      <span class="tag">CSS</span>
+      <span class="tag">React</span>
+      <span class="tag">Next.js</span>
+      <span class="tag">Express</span>
+    </div>
+  </div>
+  <div class="skill-category">
+    <h4>Game Development</h4>
+    <div class="skill-tags">
+      <span class="tag">3D Prop Design</span>
+      <span class="tag">Level Design</span>
+      <span class="tag">Character Modelling</span>
+      <span class="tag">Environment Art</span>
+      <span class="tag">UI/UX for Games</span>
+    </div>
+  </div>
+  <div class="skill-category">
+    <h4>Design &amp; Creative</h4>
+    <div class="skill-tags">
+      <span class="tag">Concept Art</span>
+      <span class="tag">Graphic Design</span>
+      <span class="tag">Visual Asset Creation</span>
+      <span class="tag">Art Direction</span>
+      <span class="tag">UI/UX Design</span>
+      <span class="tag">Video Editing</span>
+    </div>
+  </div>
+  <div class="skill-category">
+    <h4>Tools &amp; Platforms</h4>
+    <div class="skill-tags">
+      <span class="tag">GitHub</span>
+      <span class="tag">Vercel</span>
+      <span class="tag">Render</span>
+      <span class="tag">Unreal Engine</span>
+      <span class="tag">Blender</span>
+    </div>
+  </div>
+</div>
+```

@@ -1,0 +1,156 @@
+[
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "A selection of technical and creative projects I have worked on.\n\n\n\n  \n    \n      Real Time Violence Detection System\n      \n        Python\n        Deep Learning\n        Computer Vision\n        OpenCV\n        TensorFlow\n      \n    \n    \n      Developed a computer vision system using Python and deep learning to detect violent activities from live traffic and public surveillance camera feeds in real time.\n      Implemented an automated alert mechanism that instantly notifies nearby control rooms upon detection, reducing emergency response time and improving public safety.\n      Trained and fine-tuned a classification model on annotated video datasets, achieving reliable accuracy across varied lighting and crowd conditions.\n    \n  \n\n\n\n\n  More projects coming soon. Check back or visit my GitHub for updates."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Malav Jayswal",
+    "section": "",
+    "text": "Game Developer  ·  UI/UX Designer  ·  Freelance Creative\n      📍 Vadodara, India\n      \n        ✉ Email\n        ⌥ GitHub\n        in LinkedIn\n        ↓ Resume"
+  },
+  {
+    "objectID": "index.html#about-me",
+    "href": "index.html#about-me",
+    "title": "Malav Jayswal",
+    "section": "About Me",
+    "text": "About Me\nMotivated Computer Science graduate with hands-on experience in game development and a strong foundation in web technologies. Skilled in building interactive applications, designing 3D assets, and collaborating in development teams. Passionate about bridging the gap between technical functionality and creative design."
+  },
+  {
+    "objectID": "index.html#work-experience",
+    "href": "index.html#work-experience",
+    "title": "Malav Jayswal",
+    "section": "Work Experience",
+    "text": "Work Experience\n\n\n  \n    \n      \n        UI Designer, Video Editor & Graphic Designer\n        Freelance Creative Designer\n      \n      Apr 2025 – Present\n    \n    \n      Working with multiple clients across industries to deliver tailored UI/UX designs, improving user experience and visual appeal of web and mobile interfaces.\n      Producing professional video edits including promotional videos, reels, and brand content using industry-standard editing tools.\n      Creating custom graphic design assets such as logos, banners, social media creatives, and marketing collateral aligned with client brand identities.\n      Managing end-to-end client communication, requirement gathering, and delivery of creative projects within agreed timelines.\n    \n  \n\n  \n    \n      \n        Game Developer\n        Akiyam Solutions Private Limited · Vadodara, India\n      \n      Apr 2023 – Apr 2025\n    \n    \n      Designed and developed complete game characters and 3D props from scratch using industry-standard tools, ensuring high visual fidelity and performance optimization.\n      Built and iterated on game levels end-to-end, including environment layout, lighting, collision mapping, and gameplay flow for multiple game titles.\n      Collaborated closely with the development team to integrate assets into the game engine, ensuring smooth performance across target platforms.\n      Contributed to game design discussions, providing creative input on mechanics, storytelling, and visual consistency across projects.\n    \n  \n\n  \n    \n      \n        Graphic Designer (Internship)\n        Akiyam Solutions Private Limited · Vadodara, India\n      \n      Apr 2023 – Sep 2023\n    \n    \n      Designed visual assets including UI elements, promotional graphics, and in-game artwork to support ongoing game development projects.\n      Created concept art and character references used as blueprints for 3D modelling and animation pipelines.\n      Worked with the creative team to maintain consistent art direction and branding across all project deliverables."
+  },
+  {
+    "objectID": "index.html#technical-skills",
+    "href": "index.html#technical-skills",
+    "title": "Malav Jayswal",
+    "section": "Technical Skills",
+    "text": "Technical Skills\n\n  \n    Programming\n    \n      Python\n    \n  \n  \n    Python Libraries\n    \n      TensorFlow\n      Keras\n      OpenCV\n      NumPy\n      Pandas\n      Scikit-learn\n    \n  \n  \n    Web Technologies\n    \n      HTML\n      CSS\n      React\n      Next.js\n      Express\n    \n  \n  \n    Game Development\n    \n      3D Prop Design\n      Level Design\n      Character Modelling\n      Environment Art\n      UI/UX for Games\n    \n  \n  \n    Design & Creative\n    \n      Concept Art\n      Graphic Design\n      Visual Asset Creation\n      Art Direction\n      UI/UX Design\n      Video Editing\n    \n  \n  \n    Tools & Platforms\n    \n      GitHub\n      Vercel\n      Render\n      Unreal Engine\n      Blender"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About Me",
+    "section": "",
+    "text": "Game Developer · UI/UX Designer · Freelance Creative\n    \n\n\n\n📍 Location\nVadodara, India\n\n\n📞 Phone\n+91 7990238693\n\n\n✉ Email\nmalavjayswal273@gmail.com\n\n\n🔗 LinkedIn\nlinkedin.com/in/malav-jayswal\n\n\n⌥ GitHub\ngithub.com/malavjayswal"
+  },
+  {
+    "objectID": "about.html#bio",
+    "href": "about.html#bio",
+    "title": "About Me",
+    "section": "Bio",
+    "text": "Bio\nI am a motivated Computer Science graduate with hands-on experience in game development and a strong foundation in web technologies. I enjoy building interactive applications, designing 3D assets, and collaborating in cross-functional development teams.\nMy work spans game development (3D modelling, level design, environment art), UI/UX design, video editing, and graphic design — giving me a unique perspective that bridges technical and creative disciplines."
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "About Me",
+    "section": "Education",
+    "text": "Education\n\n  \n    \n      \n        Bachelor of Computer Science & Engineering\n        Parul University of Engineering & Technology · Vadodara, India\n      \n      \n        2021 – 2024\n        CGPA: 6.96\n      \n    \n  \n  \n    \n      \n        Diploma in Computer Science & Engineering\n        Parul University of Engineering & Technology · Vadodara, India\n      \n      \n        2018 – 2021\n        CGPA: 7.72"
+  },
+  {
+    "objectID": "portfolio_plan.html",
+    "href": "portfolio_plan.html",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "The user wants a personal portfolio website on GitHub Pages, modelled on the sample site at https://jaiswalsuraj487.github.io/. The portfolio content comes from their resume at D:\\Malav\\github_profile\\Malav_Jayswal_Resume.pdf. The site will use Quarto (the same framework as the sample), hosted at https://malavjayswal.github.io.\n\n\n\n\nCreate the project directory at:\nD:\\Malav\\github_profile\\malavjayswal.github.io\\\nSubfolder structure to create:\nmalavjayswal.github.io/\n├── _quarto.yml\n├── index.qmd\n├── about.qmd\n├── projects.qmd\n├── styles.css\n├── .gitignore\n├── portfolio_plan.md        ← this plan, accessible on GitHub from any device\n├── images/\n│   └── profile.jpg          ← copy from D:\\Malav\\github_profile\\profile_photo.jpg\n└── resume/\n    └── Malav_Jayswal_Resume.pdf   ← copy from D:\\Malav\\github_profile\\Malav_Jayswal_Resume.pdf\n\n\n\n\nConfigure site navigation and theme, mirroring the sample’s layout:\nproject:\n  type: website\n  output-dir: docs\n\nwebsite:\n  title: \"Malav Jayswal\"\n  navbar:\n    left:\n      - href: index.qmd\n        text: Home\n      - href: about.qmd\n        text: About\n      - href: projects.qmd\n        text: Projects\n      - href: resume/Malav_Jayswal_Resume.pdf\n        text: Resume\n\nformat:\n  html:\n    theme: cosmo\n    css: styles.css\n    toc: false\n\n\n\n\nSections: - Hero: profile photo, name, tagline, social links (GitHub, LinkedIn, Email, Resume) - About / Objective from resume - Work Experience (3 roles, chronological, with bullet points) - Technical Skills (6 categories, tag pills)\n\n\n\n\n\nName, location, contact details\nEducation:\n\nB.E. Computer Science & Engineering — Parul University (CGPA: 6.96), 2021–2024\nDiploma in Computer Science & Engineering — Parul University (CGPA: 7.72), 2018–2021\n\nShort bio\n\n\n\n\n\n\n\n\nComputer vision system (Python, deep learning) for live surveillance feeds\nAutomated alert mechanism notifying nearby control rooms\nTrained on annotated video datasets; reliable across varied lighting/crowd conditions\n\n(Placeholder section for future projects to be added)\n\n\n\n\n\n\nDark navbar (#1a1a2e) with white text\nCard-style experience and project entries\nSkill tag pills\nResponsive layout for mobile\nColor palette: deep navy #1a1a2e + accent #e94560\n\n\n\n\n\nCopy-Item \"D:\\Malav\\github_profile\\profile_photo.jpg\" `\n          \"D:\\Malav\\github_profile\\malavjayswal.github.io\\images\\profile.jpg\"\n\nCopy-Item \"D:\\Malav\\github_profile\\Malav_Jayswal_Resume.pdf\" `\n          \"D:\\Malav\\github_profile\\malavjayswal.github.io\\resume\\Malav_Jayswal_Resume.pdf\"\n\n\n\n\n# If not already installed — download from https://quarto.org/docs/get-started/\nquarto --version\n\n# Preview in browser:\ncd \"D:\\Malav\\github_profile\\malavjayswal.github.io\"\nquarto preview\nVerify all sections render correctly before publishing.\n\n\n\n\n# Build the static site into /docs\nquarto render\n\n# Initialise git and push\ncd \"D:\\Malav\\github_profile\\malavjayswal.github.io\"\ngit init\ngit add .\ngit commit -m \"Initial portfolio site\"\ngit branch -M main\ngit remote add origin https://github.com/malavjayswal/malavjayswal.github.io.git\ngit push -u origin main\n\n\n\n\n\nGo to https://github.com/malavjayswal/malavjayswal.github.io\nClick Settings → Pages\nUnder Source, select branch main and folder /docs\nSave — the site will go live at https://malavjayswal.github.io within a few minutes\n\n\n\n\n\n\nDirectory structure and assets created\n_quarto.yml written\nindex.qmd written (hero, experience, skills)\nabout.qmd written (bio, education, contact)\nprojects.qmd written\nstyles.css written\n.gitignore written\nportfolio_plan.md saved to repository\nquarto preview runs without errors locally\nHero section shows profile photo, name, links\nExperience section lists all three roles with bullets\nSkills section shows all categories\nAbout page shows education\nProjects page shows Real Time Violence Detection System\nResume PDF opens correctly from nav link\nSite is live at https://malavjayswal.github.io\nMobile layout is responsive\n\n\n\n\n\nOnce pushed to GitHub, this file is always available at:\nhttps://github.com/malavjayswal/malavjayswal.github.io/blob/main/portfolio_plan.md\nTo continue working on another machine:\ngit clone https://github.com/malavjayswal/malavjayswal.github.io.git"
+  },
+  {
+    "objectID": "portfolio_plan.html#context",
+    "href": "portfolio_plan.html#context",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "The user wants a personal portfolio website on GitHub Pages, modelled on the sample site at https://jaiswalsuraj487.github.io/. The portfolio content comes from their resume at D:\\Malav\\github_profile\\Malav_Jayswal_Resume.pdf. The site will use Quarto (the same framework as the sample), hosted at https://malavjayswal.github.io."
+  },
+  {
+    "objectID": "portfolio_plan.html#step-1-create-the-repository-folder-locally",
+    "href": "portfolio_plan.html#step-1-create-the-repository-folder-locally",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "Create the project directory at:\nD:\\Malav\\github_profile\\malavjayswal.github.io\\\nSubfolder structure to create:\nmalavjayswal.github.io/\n├── _quarto.yml\n├── index.qmd\n├── about.qmd\n├── projects.qmd\n├── styles.css\n├── .gitignore\n├── portfolio_plan.md        ← this plan, accessible on GitHub from any device\n├── images/\n│   └── profile.jpg          ← copy from D:\\Malav\\github_profile\\profile_photo.jpg\n└── resume/\n    └── Malav_Jayswal_Resume.pdf   ← copy from D:\\Malav\\github_profile\\Malav_Jayswal_Resume.pdf"
+  },
+  {
+    "objectID": "portfolio_plan.html#step-2-write-_quarto.yml",
+    "href": "portfolio_plan.html#step-2-write-_quarto.yml",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "Configure site navigation and theme, mirroring the sample’s layout:\nproject:\n  type: website\n  output-dir: docs\n\nwebsite:\n  title: \"Malav Jayswal\"\n  navbar:\n    left:\n      - href: index.qmd\n        text: Home\n      - href: about.qmd\n        text: About\n      - href: projects.qmd\n        text: Projects\n      - href: resume/Malav_Jayswal_Resume.pdf\n        text: Resume\n\nformat:\n  html:\n    theme: cosmo\n    css: styles.css\n    toc: false"
+  },
+  {
+    "objectID": "portfolio_plan.html#step-3-write-index.qmd-landing-page",
+    "href": "portfolio_plan.html#step-3-write-index.qmd-landing-page",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "Sections: - Hero: profile photo, name, tagline, social links (GitHub, LinkedIn, Email, Resume) - About / Objective from resume - Work Experience (3 roles, chronological, with bullet points) - Technical Skills (6 categories, tag pills)"
+  },
+  {
+    "objectID": "portfolio_plan.html#step-4-write-about.qmd",
+    "href": "portfolio_plan.html#step-4-write-about.qmd",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "Name, location, contact details\nEducation:\n\nB.E. Computer Science & Engineering — Parul University (CGPA: 6.96), 2021–2024\nDiploma in Computer Science & Engineering — Parul University (CGPA: 7.72), 2018–2021\n\nShort bio"
+  },
+  {
+    "objectID": "portfolio_plan.html#step-5-write-projects.qmd",
+    "href": "portfolio_plan.html#step-5-write-projects.qmd",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "Computer vision system (Python, deep learning) for live surveillance feeds\nAutomated alert mechanism notifying nearby control rooms\nTrained on annotated video datasets; reliable across varied lighting/crowd conditions\n\n(Placeholder section for future projects to be added)"
+  },
+  {
+    "objectID": "portfolio_plan.html#step-6-write-styles.css",
+    "href": "portfolio_plan.html#step-6-write-styles.css",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "Dark navbar (#1a1a2e) with white text\nCard-style experience and project entries\nSkill tag pills\nResponsive layout for mobile\nColor palette: deep navy #1a1a2e + accent #e94560"
+  },
+  {
+    "objectID": "portfolio_plan.html#step-7-copy-assets",
+    "href": "portfolio_plan.html#step-7-copy-assets",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "Copy-Item \"D:\\Malav\\github_profile\\profile_photo.jpg\" `\n          \"D:\\Malav\\github_profile\\malavjayswal.github.io\\images\\profile.jpg\"\n\nCopy-Item \"D:\\Malav\\github_profile\\Malav_Jayswal_Resume.pdf\" `\n          \"D:\\Malav\\github_profile\\malavjayswal.github.io\\resume\\Malav_Jayswal_Resume.pdf\""
+  },
+  {
+    "objectID": "portfolio_plan.html#step-8-install-quarto-and-preview-locally",
+    "href": "portfolio_plan.html#step-8-install-quarto-and-preview-locally",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "# If not already installed — download from https://quarto.org/docs/get-started/\nquarto --version\n\n# Preview in browser:\ncd \"D:\\Malav\\github_profile\\malavjayswal.github.io\"\nquarto preview\nVerify all sections render correctly before publishing."
+  },
+  {
+    "objectID": "portfolio_plan.html#step-9-render-and-push-to-github",
+    "href": "portfolio_plan.html#step-9-render-and-push-to-github",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "# Build the static site into /docs\nquarto render\n\n# Initialise git and push\ncd \"D:\\Malav\\github_profile\\malavjayswal.github.io\"\ngit init\ngit add .\ngit commit -m \"Initial portfolio site\"\ngit branch -M main\ngit remote add origin https://github.com/malavjayswal/malavjayswal.github.io.git\ngit push -u origin main"
+  },
+  {
+    "objectID": "portfolio_plan.html#step-10-enable-github-pages",
+    "href": "portfolio_plan.html#step-10-enable-github-pages",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "Go to https://github.com/malavjayswal/malavjayswal.github.io\nClick Settings → Pages\nUnder Source, select branch main and folder /docs\nSave — the site will go live at https://malavjayswal.github.io within a few minutes"
+  },
+  {
+    "objectID": "portfolio_plan.html#verification-checklist",
+    "href": "portfolio_plan.html#verification-checklist",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "Directory structure and assets created\n_quarto.yml written\nindex.qmd written (hero, experience, skills)\nabout.qmd written (bio, education, contact)\nprojects.qmd written\nstyles.css written\n.gitignore written\nportfolio_plan.md saved to repository\nquarto preview runs without errors locally\nHero section shows profile photo, name, links\nExperience section lists all three roles with bullets\nSkills section shows all categories\nAbout page shows education\nProjects page shows Real Time Violence Detection System\nResume PDF opens correctly from nav link\nSite is live at https://malavjayswal.github.io\nMobile layout is responsive"
+  },
+  {
+    "objectID": "portfolio_plan.html#access-this-plan-from-any-device",
+    "href": "portfolio_plan.html#access-this-plan-from-any-device",
+    "title": "Plan: Build Malav Jayswal’s GitHub Portfolio",
+    "section": "",
+    "text": "Once pushed to GitHub, this file is always available at:\nhttps://github.com/malavjayswal/malavjayswal.github.io/blob/main/portfolio_plan.md\nTo continue working on another machine:\ngit clone https://github.com/malavjayswal/malavjayswal.github.io.git"
+  }
+]

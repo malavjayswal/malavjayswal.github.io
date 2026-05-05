@@ -1,0 +1,63 @@
+---
+title: "About Me"
+---
+
+```{=html}
+<div class="about-wrapper">
+  <div class="about-photo-col">
+    <img src="images/profile.jpg" alt="Malav Jayswal" class="about-photo" />
+  </div>
+  <div class="about-info-col">
+    <h2>Malav Jayswal</h2>
+    <p class="about-tagline">Game Developer · UI/UX Designer · Freelance Creative</p>
+    <table class="contact-table">
+      <tr><td>📍 Location</td><td>Vadodara, India</td></tr>
+      <tr><td>📞 Phone</td><td>+91 7990238693</td></tr>
+      <tr><td>✉ Email</td><td><a href="mailto:malavjayswal273@gmail.com">malavjayswal273@gmail.com</a></td></tr>
+      <tr><td>🔗 LinkedIn</td><td><a href="https://linkedin.com/in/malav-jayswal" target="_blank">linkedin.com/in/malav-jayswal</a></td></tr>
+      <tr><td>⌥ GitHub</td><td><a href="https://github.com/malavjayswal" target="_blank">github.com/malavjayswal</a></td></tr>
+    </table>
+  </div>
+</div>
+```
+
+---
+
+## Bio
+
+I am a motivated Computer Science graduate with hands-on experience in game development and a strong foundation in web technologies. I enjoy building interactive applications, designing 3D assets, and collaborating in cross-functional development teams.
+
+My work spans game development (3D modelling, level design, environment art), UI/UX design, video editing, and graphic design — giving me a unique perspective that bridges technical and creative disciplines.
+
+---
+
+## Education
+
+```{=html}
+<div class="edu-grid">
+  <div class="edu-card">
+    <div class="edu-header">
+      <div>
+        <h3>Bachelor of Computer Science &amp; Engineering</h3>
+        <p class="edu-institution">Parul University of Engineering &amp; Technology · Vadodara, India</p>
+      </div>
+      <div class="edu-meta">
+        <span class="edu-year">2021 – 2024</span>
+        <span class="edu-cgpa">CGPA: 6.96</span>
+      </div>
+    </div>
+  </div>
+  <div class="edu-card">
+    <div class="edu-header">
+      <div>
+        <h3>Diploma in Computer Science &amp; Engineering</h3>
+        <p class="edu-institution">Parul University of Engineering &amp; Technology · Vadodara, India</p>
+      </div>
+      <div class="edu-meta">
+        <span class="edu-year">2018 – 2021</span>
+        <span class="edu-cgpa">CGPA: 7.72</span>
+      </div>
+    </div>
+  </div>
+</div>
+```

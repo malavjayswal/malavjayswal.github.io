@@ -1,0 +1,35 @@
+---
+title: "Projects"
+---
+
+A selection of technical and creative projects I have worked on.
+
+---
+
+```{=html}
+<div class="projects-grid">
+
+  <div class="project-card">
+    <div class="project-header">
+      <h3>Real Time Violence Detection System</h3>
+      <div class="project-tags">
+        <span class="tag">Python</span>
+        <span class="tag">Deep Learning</span>
+        <span class="tag">Computer Vision</span>
+        <span class="tag">OpenCV</span>
+        <span class="tag">TensorFlow</span>
+      </div>
+    </div>
+    <ul class="project-bullets">
+      <li>Developed a computer vision system using Python and deep learning to detect violent activities from live traffic and public surveillance camera feeds in real time.</li>
+      <li>Implemented an automated alert mechanism that instantly notifies nearby control rooms upon detection, reducing emergency response time and improving public safety.</li>
+      <li>Trained and fine-tuned a classification model on annotated video datasets, achieving reliable accuracy across varied lighting and crowd conditions.</li>
+    </ul>
+  </div>
+
+</div>
+
+<div class="more-projects-note">
+  <p>More projects coming soon. Check back or <a href="https://github.com/malavjayswal" target="_blank">visit my GitHub</a> for updates.</p>
+</div>
+```

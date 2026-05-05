@@ -1,0 +1,33 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Malav Jayswal"
+  navbar:
+    background: dark
+    foreground: light
+    left:
+      - href: index.qmd
+        text: Home
+      - href: about.qmd
+        text: About
+      - href: projects.qmd
+        text: Projects
+    right:
+      - href: resume/Malav_Jayswal_Resume.pdf
+        text: Resume
+        target: _blank
+      - icon: github
+        href: https://github.com/malavjayswal
+        target: _blank
+      - icon: linkedin
+        href: https://linkedin.com/in/malav-jayswal
+        target: _blank
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    page-layout: full
